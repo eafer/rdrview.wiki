@@ -1,0 +1,1 @@
+**This is a place for rdrview users to share any information about the tool that they believe might be useful to others. Anyone can edit it, and the content is not usually endorsed or verified by the developer.**
